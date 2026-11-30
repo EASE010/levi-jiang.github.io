@@ -284,6 +284,7 @@ h1, h2, h3 { font-weight: 400; line-height: 1.05; }
 .socials a { width: 44px; height: 44px; display: inline-flex; align-items: center; justify-content: center; border: 1px solid rgba(255,255,255,.3); border-radius: 50%; color: #fff; transition: all .2s ease; }
 .socials a:hover { background: #fff; border-color: #fff; color: var(--ink); transform: translateY(-2px); }
 .socials svg { width: 18px; height: 18px; }
+.footer-funfact { margin: 0 0 26px; font-family: var(--sans); font-size: 0.9rem; line-height: 1.5; color: rgba(255,255,255,.72); }
 .footer-bottom { margin-top: 22px; font-family: var(--sans); font-size: 0.82rem; letter-spacing: 0.06em; color: rgba(255,255,255,.5); }
 
 /* ---------- Responsive ---------- */
